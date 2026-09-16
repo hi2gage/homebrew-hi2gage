@@ -1,6 +1,6 @@
 cask "buildsignal" do
-  version "0.0.15"
-  sha256 "a839bbf73881516537203bec60029c50e18bf3f4cdeb1ad44b8d5e0077edb393"
+  version "0.0.16"
+  sha256 "47b91f1c939d0eb9e4bcbb78570922cb17b58183205c3b5e28de1a98ce8bcc51"
 
   url "https://github.com/hi2gage/BuildSignal/releases/download/v#{version}/BuildSignal-#{version}.zip"
   name "BuildSignal"
