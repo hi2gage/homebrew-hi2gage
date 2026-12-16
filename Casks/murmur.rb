@@ -1,6 +1,6 @@
 cask "murmur" do
-  version "0.1.0"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  version "0.0.1"
+  sha256 "9fe1b5a76b7f15e90b7b522d1a115b657cfd8e68405028402ecd76ad658bec43"
 
   url "https://github.com/hi2gage/murmur-releases/releases/download/v#{version}/Murmur-#{version}.zip"
   name "Murmur"
